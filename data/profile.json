@@ -1,0 +1,112 @@
+{
+  "name": "Kaplan Eth",
+  "title": "Finance & Web3 Professional",
+  "summary": "Finance professional with 5+ years of experience spanning digital asset advisory, market making, algorithmic trading, business development, and traditional wealth management. Dual expertise across traditional finance/investments and crypto/Web3 opportunities.",
+  "target_locations": ["remote", "dubai", "abu dhabi"],
+  "education": [
+    {
+      "degree": "MBA in Trading (Options & Equity Derivatives)",
+      "institution": "ESLSCA Business School",
+      "certifications": ["Bloomberg Certification", "HEC Certification"]
+    }
+  ],
+  "experience": [
+    {
+      "title": "Digital Asset Advisory & Capital Raising",
+      "years": "2023-present",
+      "highlights": [
+        "Raised $200M+ in capital since 2023",
+        "Built institutional partnerships across Web3 and traditional finance",
+        "Developed go-to-market strategies for digital asset products"
+      ]
+    },
+    {
+      "title": "Algorithmic Trading & Market Making",
+      "years": "2021-present",
+      "highlights": [
+        "Designed and deployed algorithmic trading systems",
+        "Market making across centralized and decentralized exchanges",
+        "Quantitative strategy development using Python"
+      ]
+    },
+    {
+      "title": "Business Development & Client Acquisition",
+      "years": "2019-present",
+      "highlights": [
+        "Institutional sales and partnership development",
+        "Client acquisition across private banks, hedge funds, sovereign wealth entities",
+        "Cross-border deal origination"
+      ]
+    },
+    {
+      "title": "Traditional Wealth Management",
+      "years": "2019-2022",
+      "highlights": [
+        "Portfolio management and financial advisory",
+        "HNW and institutional client relationship management",
+        "Derivatives structuring and risk management"
+      ]
+    }
+  ],
+  "ventures": [
+    {"name": "MagnetX", "type": "Web3"},
+    {"name": "Web42", "type": "Web3/Web2"},
+    {"name": "Matchain", "type": "Web3"}
+  ],
+  "core_skills": [
+    "Algorithmic Trading",
+    "Market Making",
+    "Derivatives",
+    "Financial Modeling",
+    "Portfolio Management",
+    "Capital Raising",
+    "Business Development",
+    "Go-to-Market Strategy",
+    "Python",
+    "VBA",
+    "API Integrations",
+    "Client Acquisition",
+    "Institutional Sales",
+    "Digital Asset Advisory",
+    "DeFi",
+    "Tokenomics",
+    "Smart Contracts",
+    "Risk Management"
+  ],
+  "industries": [
+    "Traditional Finance",
+    "Investment Banking",
+    "Wealth Management",
+    "Crypto / Digital Assets",
+    "Web3",
+    "DeFi",
+    "FinTech"
+  ],
+  "network": [
+    "Mechanism Capital",
+    "Pantera Capital",
+    "Multicoin Capital",
+    "Delphi Digital",
+    "Paradigm",
+    "Major global exchanges",
+    "Private banks",
+    "Hedge funds",
+    "Sovereign wealth entities"
+  ],
+  "target_roles": [
+    "Head of Trading",
+    "Head of Business Development",
+    "VP of Institutional Sales",
+    "Director of Digital Assets",
+    "Portfolio Manager",
+    "Head of Partnerships",
+    "Chief Strategy Officer",
+    "BD Lead (Crypto/Web3)",
+    "Quantitative Trader",
+    "Market Making Lead",
+    "Investment Director",
+    "Head of Capital Markets"
+  ],
+  "seniority_levels": ["senior", "lead", "director", "vp", "head", "c-level"],
+  "min_experience_years": 5
+}

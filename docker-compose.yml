@@ -1,0 +1,22 @@
+services:
+  # Main pipeline — runs 24/7
+  pipeline:
+    build: .
+    container_name: job-pipeline
+    command: python main.py run
+    env_file: .env
+    volumes:
+      - ./data:/app/data
+    restart: unless-stopped
+
+  # Dashboard — web UI
+  dashboard:
+    build: .
+    container_name: job-dashboard
+    command: python main.py dashboard
+    env_file: .env
+    ports:
+      - "8050:8050"
+    volumes:
+      - ./data:/app/data
+    restart: unless-stopped

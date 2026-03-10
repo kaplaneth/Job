@@ -1,0 +1,41 @@
+# Core
+python-dotenv==1.1.0
+pydantic==2.11.1
+
+# Scraping
+scrapy==2.12.0
+playwright==1.50.0
+httpx==0.28.1
+beautifulsoup4==4.13.3
+lxml==5.3.1
+
+# AI / LLM
+anthropic==0.52.0
+openai==1.75.0
+numpy==2.2.4
+
+# Database
+sqlalchemy==2.0.38
+alembic==1.14.1
+
+# Dashboard
+dash==3.0.2
+dash-bootstrap-components==2.0.0
+plotly==6.0.1
+
+# Notifications
+python-telegram-bot==22.0
+aiosmtplib==3.0.2
+
+# Scheduling
+apscheduler==3.11.0
+
+# Utilities
+loguru==0.7.3
+tenacity==9.0.0
+jinja2==3.1.5
+
+# Testing
+pytest==8.3.5
+pytest-asyncio==0.25.3
+pytest-cov==6.1.0
